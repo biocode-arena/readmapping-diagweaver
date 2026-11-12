@@ -127,7 +127,7 @@
     {
       "id": "hits",
       "title": "Select seed matches",
-      "detail": "Match minimizers; cap occurrences at 700 for short reads, or 12/160 by rare-seed count and span for long.",
+      "detail": "Match minimizers; cap occurrences at 700 for short reads or 12/160 by rare-seed count and span for long reads.",
       "methods": [
         "candidate_selection/seed_frequency_control/high_occurrence_seed_filter"
       ],
@@ -671,7 +671,7 @@
     {
       "id": "long_retry",
       "title": "Retry with repeat seeds",
-      "detail": "If cap-12 chains are absent, span <65 % of the read or score <0.015 × read length, rerun with cap 160.",
+      "detail": "If chains at seed cap 12 are absent, span <65 % of the read or score <0.015 × read length, retry at cap 160.",
       "methods": [
         "candidate_selection/seed_frequency_control/repeat_seed_rescue"
       ],

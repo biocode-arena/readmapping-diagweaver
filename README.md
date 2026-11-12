@@ -22,12 +22,12 @@ Rank 10 of 21 in the readmapping Software Ranking, feed of 2026-11-11.
 
 *Figure 1. How DiagWeaver works. Steps of the default run in the benchmark, summarised by an LLM from the benchmarked source, each anchored to code lines. Tags name the ontology slot.*
 
-A Python reader streams the FASTQ files named in the manifest to a C++ mapper, which builds an in-memory index of canonical 17-mer minimizers (window 5) in a radix-sorted array with an 18-bit directory.
-Short reads look up their minimizers, weight them by frequency, and vote for strand and diagonal within 7 bases.
-Up to 160 loci are scored by banded affine alignment (match +2, mismatch down to -4 by base quality, gap open 6, extension 1), eight corridors at a time with SSE2.
-A 13-base prefix search backs up weak seeds.
-The first 2,048 pairs set the fragment length mean and spread, pairs are chosen by combined score with a fragment penalty, and a missing mate is searched near its partner with 11-mer votes.
-Long reads use a smoothed diagonal histogram in 256-base bins, a sparse chaining step that rewards new exact bases and charges gaps, and banded global alignment between anchors.
+- Build an in-memory canonical 17-mer minimizer index with window 5, a radix-sorted array and an 18-bit directory
+- Score up to 160 loci by banded affine alignment: match +2, mismatch down to -4 by quality, gap open 6, gap extension 1
+- Back up weak seeds with a 13-base prefix search
+- Estimate the mean and spread of fragment lengths from the first 2,048 pairs
+- Rescue missing mates near their partners with 11-mer votes
+- Align between long-read anchors with banded global alignment
 
 ## Design compared with established tools
 

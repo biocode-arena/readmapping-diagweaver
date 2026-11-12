@@ -32,8 +32,8 @@
 <rect x="16" y="249" width="448" height="89" fill="#ffffff" stroke="#c3ccd2" rx="6"/>
 <text x="28" y="268.96" font-size="11" fill="#56657a" font-weight="600">Candidate selection</text>
 <text x="28" y="291.04" font-size="14" fill="#202c3a" font-weight="600">Select seed matches</text>
-<text x="28" y="311.32" font-size="12" fill="#56657a">Match minimizers; cap occurrences at 700 for short reads, or 12/160</text>
-<text x="28" y="326.32" font-size="12" fill="#56657a">by rare-seed count and span for long.</text>
+<text x="28" y="311.32" font-size="12" fill="#56657a">Match minimizers; cap occurrences at 700 for short reads or 12/160</text>
+<text x="28" y="326.32" font-size="12" fill="#56657a">by rare-seed count and span for long reads.</text>
 </g>
 <g data-stage="diagonals">
 <rect x="16" y="362" width="448" height="89" fill="#ffffff" stroke="#c3ccd2" rx="6"/>
@@ -97,8 +97,8 @@
 <rect x="16" y="1168" width="448" height="89" fill="#ffffff" stroke="#c3ccd2" rx="6" stroke-dasharray="4 3"/>
 <text x="28" y="1187.96" font-size="11" fill="#56657a" font-weight="600">Candidate selection · If weak long chain</text>
 <text x="28" y="1210.04" font-size="14" fill="#202c3a" font-weight="600">Retry with repeat seeds</text>
-<text x="28" y="1230.32" font-size="12" fill="#56657a">If cap-12 chains are absent, span &lt;65 % of the read or score &lt;0.015</text>
-<text x="28" y="1245.32" font-size="12" fill="#56657a">× read length, rerun with cap 160.</text>
+<text x="28" y="1230.32" font-size="12" fill="#56657a">If chains at seed cap 12 are absent, span &lt;65 % of the read or score</text>
+<text x="28" y="1245.32" font-size="12" fill="#56657a">&lt;0.015 × read length, retry at cap 160.</text>
 </g>
 <g data-stage="long_gaps">
 <rect x="16" y="1281" width="448" height="89" fill="#ffffff" stroke="#c3ccd2" rx="6" stroke-dasharray="4 3"/>
